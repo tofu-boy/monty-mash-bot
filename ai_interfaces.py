@@ -3,9 +3,13 @@ from abc import ABC, abstractmethod
 from pydantic import BaseModel
 from typing import Dict, List, Any
 
+class Category(BaseModel):
+    name: str
+    values: List[str]
+
 class MashCategoriesResponse(BaseModel):
     mash_choices: List[str]
-    categories: Dict[str, List[str]]
+    categories: List[Category]
 
 class GameSummaryResponse(BaseModel):
     summary: str
@@ -16,7 +20,9 @@ class ThemeRequest(BaseModel):
 class GameState(BaseModel):
     results: Dict[str, str]
 
-class AIChatCompletion(ABC):
+
+
+class AIChatCompletion(ABC): #these are here because I had ollama running too with a tinyllama as a backup but it didn't support json schema output
     """
     Abstract base class for AI chat completion services.
     """

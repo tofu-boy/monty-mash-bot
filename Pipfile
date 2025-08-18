@@ -9,8 +9,5 @@ uvicorn = {extras = ["standard"], version = "*"}
 google-generativeai = "*"
 python-dotenv = "*"
 
-[dev-packages]
-ollama = "*"
-
 [requires]
 python_version = "3.12"
