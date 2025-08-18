@@ -8,6 +8,12 @@ fastapi = "*"
 uvicorn = {extras = ["standard"], version = "*"}
 google-generativeai = "*"
 python-dotenv = "*"
+gunicorn = "*"
+
+[dev-packages]
+pytest = "*"
+pytest-asyncio = "*"
+httpx = "*"
 
 [requires]
 python_version = "3.12"
