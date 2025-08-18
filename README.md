@@ -44,11 +44,6 @@ A health check endpoint is available to verify that the service is running and r
 *   **Endpoint:** `GET /health`
 *   **Success Response:** `{"status": "ok"}`
 
-### Metrics
-The service exposes a `/metrics` endpoint in Prometheus format, providing key application metrics like request latency, counts, and error rates. This endpoint can be scraped by a Prometheus server for monitoring and alerting.
-
-*   **Endpoint:** `GET /metrics`
-
 ## Running in Production (Low-Traffic)
 
 While `uvicorn` is excellent for development, for a production environment, it's recommended to use a process manager like Gunicorn to handle the Uvicorn workers. This provides more robustness and better performance.
