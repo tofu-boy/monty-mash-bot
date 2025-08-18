@@ -25,3 +25,6 @@ This is a repo for a coding challenge in which I am to create a http endpoint to
     ```bash
     pipenv run python main.py
     ```
+
+4. **View the docs:**
+    Once the app is running navigate to localhost:8000/docs and see the swagger documentation
