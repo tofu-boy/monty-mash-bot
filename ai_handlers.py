@@ -1,8 +1,6 @@
 # ai_handlers.py
 import json
-from typing import Dict, List, Any
-import asyncio
-# Assuming ai_interfaces.py is in the same directory
+from typing import Dict
 from ai_interfaces import AIChatCompletion, MashCategoriesResponse, GameSummaryResponse
 import google.generativeai as genai
 

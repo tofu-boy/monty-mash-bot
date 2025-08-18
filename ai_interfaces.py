@@ -1,7 +1,7 @@
 # ai_interfaces.py
 from abc import ABC, abstractmethod
 from pydantic import BaseModel
-from typing import Dict, List, Any
+from typing import Dict, List
 
 class Category(BaseModel):
     name: str
