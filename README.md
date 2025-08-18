@@ -77,3 +77,23 @@ While `uvicorn` is excellent for development, for a production environment, it's
     ```bash
     pipenv run pytest
     ```
+
+
+## **FOLLOW UP QUESTIONS**
+These questions come directly from the notion page and my answers follow each question.
+1. How would you ensure that any AI-generated suggestions are appropriate?
+    Prompt engineering: Tell the model to not generate any nsfw/adult content.
+    Model Selection: Leverage popular AI providers that can provide content filtering options on their platform when configuring access/endpoint.
+    Post Processing: Could have a defined blacklist of naughty words to check model responses against.
+2. How would you protect this service from attempts to leak AI internals, such as system prompts?
+    Input sanitization: All user input strictly validated and sanitized.
+    Minimalist responses: configuring the output schema to only return set fields.
+3. How would you keep costs low for this service? If using a third party for an AI model, how would you avoid bad actors causing high usage/costs?
+    AI model selection: use a cost-effective and smaller model like Gemini 1.5 Flash, GPT-4o or small local model like TinyLlama
+    Rate Limiting: Don't allow users to spam the service from a specific IP address.
+    Budget Alerts: Configure cost monitoring on the service endpoint.
+4. What would you change about running your service in a high-traffic production environment? What supporting services would be useful?
+    CI/CD: Automated testing and deploying enableing faster deployment of service
+    Load Balancing: Place a load balancer in front of the service to distribute incoming requests evenly across containers running the service.
+5. What’s something you would add to or change about your solution if you had a week to work on it?
+    Local TinyLlama working: I'd get a local model running. I'd connect it to the front end like mentioned in the notion.
